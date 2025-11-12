@@ -1,0 +1,42 @@
+
+        body {
+            background-color: #FFF0F5;
+        }
+
+        h1 {
+            color: #4B0082;
+            font-family: 'Georgia', serif;
+            font-size: 36px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #FF8C00;
+            font-family: 'Arial', sans-serif;
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .block {
+            background-color: #FFFACD;
+            padding: 20px 0;
+            margin: 20px 0;
+        }
+
+        .text {
+            color: #006400;
+            font-family: 'Verdana', sans-serif;
+            font-size: 18px;
+            text-align: justify;
+            padding: 0 20px;
+        }
+
+        .ex-block {
+            background-color: #E6F7FF;
+            color: #555;
+            font-family: 'Times New Roman', serif;
+            font-size: 20px;
+            text-align: center;
+            padding: 15px;
+        }
+    
